@@ -1,0 +1,5 @@
+{
+  "name": "Numeric Cipher Translator",
+  "description": "A bidirectional translator that converts text to a specific 2-digit numeric cipher and back, featuring a modern, responsive UI.",
+  "requestFramePermissions": []
+}
