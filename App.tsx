@@ -39,11 +39,11 @@ const App: React.FC = () => {
               <ArrowRightLeft size={18} />
             </div>
             <h1 className="text-xl font-bold bg-gradient-to-r from-indigo-600 to-blue-600 bg-clip-text text-transparent">
-              Stefson<span className="font-light text-slate-900">Translator</span>
+              Stefson<span className="font-light text-slate-900">Translate</span>
             </h1>
           </div>
           <div className="text-xs font-medium text-slate-500 bg-slate-100 px-3 py-1 rounded-full">
-            By John Stefadouros
+            A=01 • Space=00
           </div>
         </div>
       </header>
@@ -53,10 +53,10 @@ const App: React.FC = () => {
         
         <div className="text-center mb-10">
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">
-            Stefson Translator
+            Stefson Translate
           </h2>
           <p className="text-slate-600 max-w-2xl mx-auto">
-            Type in either box to translate instantly. Characters like <code className="bg-slate-200 px-1 rounded text-slate-800">'</code> or <code className="bg-slate-200 px-1 rounded text-slate-800">;</code> are ignored during encoding.
+            Type in either box. Characters like <code className="bg-slate-200 px-1 rounded text-slate-800">'</code> or <code className="bg-slate-200 px-1 rounded text-slate-800">;</code> are ignored.
           </p>
         </div>
 
@@ -67,13 +67,13 @@ const App: React.FC = () => {
           <div className="flex flex-col h-full">
             <div className="flex items-center gap-2 mb-2 px-1">
               <Type size={16} className="text-indigo-500" />
-              <span className="text-sm font-medium text-slate-500">Standard Text</span>
+              <span className="text-sm font-medium text-slate-500">Text</span>
             </div>
             <TranslationArea 
-              label="Text Input"
+              label="Text"
               value={textValue}
               onChange={handleTextChange}
-              placeholder="Type standard text here (e.g., Hello World)..."
+              placeholder="Type text here..."
               active={lastEdited === 'text'}
             />
           </div>
@@ -87,13 +87,13 @@ const App: React.FC = () => {
           <div className="flex flex-col h-full">
              <div className="flex items-center gap-2 mb-2 px-1">
               <Binary size={16} className="text-indigo-500" />
-              <span className="text-sm font-medium text-slate-500">Stefson</span>
+              <span className="text-sm font-medium text-slate-500">Numbers</span>
             </div>
             <TranslationArea 
-              label="Cipher Output"
+              label="Numbers"
               value={cipherValue}
               onChange={handleCipherChange}
-              placeholder="Type numeric cipher here (e.g., 0805121215)..."
+              placeholder="Type numbers here (e.g. 010200)..."
               active={lastEdited === 'cipher'}
             />
           </div>
@@ -107,7 +107,7 @@ const App: React.FC = () => {
       {/* Footer */}
       <footer className="bg-white border-t border-slate-200 py-6">
         <div className="max-w-5xl mx-auto px-4 text-center text-slate-400 text-sm">
-          <p>&copy; {new Date().getFullYear()} Stefson Translator. All calculations performed locally.</p>
+          <p>&copy; {new Date().getFullYear()} Stefson Translate.</p>
         </div>
       </footer>
     </div>

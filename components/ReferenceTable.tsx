@@ -26,11 +26,11 @@ const ReferenceTable: React.FC = () => {
       >
         {isOpen ? (
           <>
-            <ChevronUp size={16} /> Hide Cipher Reference
+            <ChevronUp size={16} /> Hide Reference
           </>
         ) : (
           <>
-            <Info size={16} /> Show Cipher Reference
+            <Info size={16} /> Show Reference
             <ChevronDown size={16} /> 
           </>
         )}
