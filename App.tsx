@@ -39,11 +39,11 @@ const App: React.FC = () => {
               <ArrowRightLeft size={18} />
             </div>
             <h1 className="text-xl font-bold bg-gradient-to-r from-indigo-600 to-blue-600 bg-clip-text text-transparent">
-              Cipher<span className="font-light text-slate-900">Translator</span>
+              Stefson<span className="font-light text-slate-900">Translator</span>
             </h1>
           </div>
           <div className="text-xs font-medium text-slate-500 bg-slate-100 px-3 py-1 rounded-full">
-            A=01 • Space=00
+            By John Stefadouros
           </div>
         </div>
       </header>
@@ -87,7 +87,7 @@ const App: React.FC = () => {
           <div className="flex flex-col h-full">
              <div className="flex items-center gap-2 mb-2 px-1">
               <Binary size={16} className="text-indigo-500" />
-              <span className="text-sm font-medium text-slate-500">Numeric Cipher</span>
+              <span className="text-sm font-medium text-slate-500">Stefson</span>
             </div>
             <TranslationArea 
               label="Cipher Output"
