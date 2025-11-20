@@ -53,7 +53,7 @@ const App: React.FC = () => {
         
         <div className="text-center mb-10">
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">
-            Bidirectional Translation
+            Stefson Translator
           </h2>
           <p className="text-slate-600 max-w-2xl mx-auto">
             Type in either box to translate instantly. Characters like <code className="bg-slate-200 px-1 rounded text-slate-800">'</code> or <code className="bg-slate-200 px-1 rounded text-slate-800">;</code> are ignored during encoding.
@@ -107,7 +107,7 @@ const App: React.FC = () => {
       {/* Footer */}
       <footer className="bg-white border-t border-slate-200 py-6">
         <div className="max-w-5xl mx-auto px-4 text-center text-slate-400 text-sm">
-          <p>&copy; {new Date().getFullYear()} Numeric Cipher Translator. All calculations performed locally.</p>
+          <p>&copy; {new Date().getFullYear()} Stefson Translator. All calculations performed locally.</p>
         </div>
       </footer>
     </div>
